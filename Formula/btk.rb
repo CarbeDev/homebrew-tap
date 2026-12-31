@@ -7,13 +7,13 @@
 class Btk < Formula
   desc "Blood Token Killer - fast, fail-closed CLI output compressor"
   homepage "https://github.com/CarbeDev/btk"
-  version "0.3.0"
+  version "0.4.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/CarbeDev/btk/releases/download/v#{version}/btk-#{version}-darwin-arm64.tar.gz"
-      sha256 "8004615c4308fce1b168d4482cce48b8e544af9595df593e516bceb3e60d7bfa"
+      sha256 "117147ed586899c42dc91eae0a3218af8d28669f3ab806eee6605078de1e551a"
     end
 
     on_intel do
@@ -24,12 +24,12 @@ class Btk < Formula
   on_linux do
     on_intel do
       url "https://github.com/CarbeDev/btk/releases/download/v#{version}/btk-#{version}-linux-x86_64.tar.gz"
-      sha256 "1bdca912e08dccd1fe82bbfd6b296d24750b06c4ca74514d1f1ca669e0be8f7d"
+      sha256 "f9019af7dfb71c5bb768497ca7bad5b284c3e9f4da88e20f2275780aa22d1cd2"
     end
 
     on_arm do
       url "https://github.com/CarbeDev/btk/releases/download/v#{version}/btk-#{version}-linux-aarch64.tar.gz"
-      sha256 "6ae5d7fef3395e0250ad59fb6226e50c7a6b77b00610c681256fa65b3ebd7507"
+      sha256 "80b23d94689e98fa67caa513da753a884cb63fcb829734c79e56c13539954ce1"
     end
   end
 
